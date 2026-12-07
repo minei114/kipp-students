@@ -323,35 +323,51 @@
   <script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
   <script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
   <link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+  <style>
+  .reveal .slides section ul { font-size: 0.72em; }
+  .reveal .mermaid svg { max-height: 420px; max-width: 100%; }
+  .reveal .mermaid,
+  .reveal .mermaid svg,
+  .reveal .mermaid text,
+  .reveal .mermaid tspan,
+  .reveal .mermaid .nodeLabel,
+  .reveal .mermaid .edgeLabel,
+  .reveal .mermaid .label,
+  .reveal .mermaid foreignObject div {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+  }
+  </style>
 </head>
 <body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
 
-<section id="dilema-tulisan-rapi-belum-tentu-tepat" class="slide level2 smaller">
-<h2>1. Dilema: tulisan rapi belum tentu tepat</h2>
+<section id="dilema-tulisan-rapi-belum-tentu-tepat" class="slide level2">
+<h2>1 · Dilema: tulisan rapi belum tentu tepat</h2>
 <h3 id="di-balik-tulisan-yang-tampak-sempurna">Di Balik Tulisan yang Tampak Sempurna</h3>
 <p>AI for Academic Writing · KIPP Triune Academic Commons</p>
 <p><strong>Michelle Nataneilla (18225071) · Tim 05</strong></p>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <ul>
 <li>AI menghasilkan tulisan yang tampak rapi dan meyakinkan</li>
 <li>Kerapian tidak menjamin kebenaran atau kekuatan argumen</li>
 <li>Target: tulisan kritis dan dapat dipertanggungjawabkan</li>
 </ul>
-<div class="cell" data-reveal="true" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
 <aside class="notes">
-<p>Selamat pagi. Saya Michelle Nataneilla dari Tim 05. Hari ini saya membahas satu dilema: AI generatif dapat membuat tulisan terlihat rapi dan meyakinkan dalam hitungan detik, tetapi tulisan yang rapi belum tentu tepat. Referensi bisa tidak sesuai, informasi bisa keliru, dan argumen bisa masuk ke tulisan tanpa benar-benar dipahami. Akibatnya, menulis berisiko berubah menjadi kegiatan menyusun teks, bukan membangun pemahaman. Karena itu, target kita bukan sekadar mahasiswa yang bisa menghasilkan tulisan dengan bantuan AI. Targetnya adalah mahasiswa yang mampu merumuskan masalah, menilai sumber, memeriksa fakta, dan mempertanggungjawabkan setiap argumen. Itulah tujuan tema AI for Academic Writing yang dikembangkan Tim 05 dan Tim 06 di KIPP Triune Academic Commons. Dalam lima menit ke depan, saya akan menunjukkan masalahnya, artefaknya, bukti yang tersedia, dan cara mencobanya.</p>
+<p>AI generatif sekarang dapat membantu mahasiswa menghasilkan tulisan akademik yang terlihat rapi dan meyakinkan. Namun, tulisan yang terlihat bagus belum tentu memiliki argumen yang kuat atau informasi yang benar. Masalahnya muncul ketika kita terlalu percaya pada hasil AI tanpa memeriksa kembali sumber, data, dan kesesuaian isinya. Dalam konteks penulisan akademik, hal ini cukup berisiko karena setiap informasi dan argumen harus bisa dipertanggungjawabkan. Melalui tema AI for Academic Writing, saya ingin menunjukkan bagaimana AI bisa digunakan sebagai alat bantu tanpa menggantikan proses berpikir mahasiswa. Target akhirnya bukan sekadar menghasilkan tulisan yang lebih cepat atau terlihat lebih baik, tetapi membangun kebiasaan menulis yang kritis, terverifikasi, dan tetap melibatkan keputusan manusia.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -364,26 +380,30 @@
           display:block!important;
       }</style></aside>
 </section>
-<section id="akar-masalah-ai-tanpa-verifikasi" class="slide level2 smaller">
-<h2>2. Akar masalah: AI tanpa verifikasi</h2>
+<section id="akar-masalah-ai-tanpa-verifikasi" class="slide level2">
+<h2>2 · Akar masalah: AI tanpa verifikasi</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:45%;">
 <ul>
 <li>Dua responden salah diklasifikasikan sebagai pengguna AI</li>
 <li>Korelasi berubah dari −0,83 menjadi −0,79 setelah koreksi</li>
 <li>Jumlah sampel dan tahun publikasi referensi juga tidak konsisten</li>
 </ul>
-<div class="cell" data-reveal="true" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+</div></div>
 <aside class="notes">
-<p>Masalah ini bukan sekadar teori. Dalam artefak C-W01, sebuah draf akademik dievaluasi dan menghasilkan sembilan temuan. Salah satunya adalah dua responden yang tidak menggunakan AI ikut dimasukkan ke kelompok pengguna pendamping. Setelah dikeluarkan, jumlah sampel berubah dari 25 menjadi 23 dan korelasi berubah dari minus 0,83 menjadi minus 0,79. Artinya, keputusan kecil dalam mengolah data dapat memengaruhi hasil. Temuan lain berkaitan dengan jumlah sampel dan tahun publikasi referensi yang tidak sesuai dengan sumber aslinya. Pada pengujian P-W01, permintaan lima referensi jurnal beserta DOI tanpa keharusan memeriksa keberadaannya juga menunjukkan bahwa versi awal prompt belum cukup kuat. Diagram ini membandingkan dua pendekatan. Pendekatan pertama menerima hasil AI apa adanya. Sementara itu, Triune Intelligence menggabungkan individu, kolektif, dan AI dengan pemeriksaan sebelum tulisan digunakan.</p>
+<p>Masalah penggunaan AI tanpa verifikasi terlihat dari evaluasi yang dilakukan terhadap salah satu draf akademik. Terdapat sembilan temuan, termasuk dua responden yang sebenarnya bukan pengguna AI tetapi salah diklasifikasikan sebagai pengguna. Setelah kedua responden tersebut dikeluarkan, jumlah sampel berubah dari 25 menjadi 23 dan korelasi berubah dari minus 0,83 menjadi minus 0,79. Selain itu, ditemukan ketidakkonsistenan jumlah sampel dan tahun publikasi referensi. Temuan ini menunjukkan bahwa hasil analisis yang terlihat meyakinkan tetap perlu diperiksa kembali. Karena itu, ada perbedaan antara menggunakan AI secara sembarangan dan menerapkan Triune Intelligence. Dalam pendekatan kedua, AI digunakan bersama kemampuan individu dan masukan kolektif, sementara manusia tetap memeriksa sumber, data, serta interpretasi sebelum menerima hasilnya.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -396,26 +416,30 @@
           display:block!important;
       }</style></aside>
 </section>
-<section id="artefak-sebagai-solusi" class="slide level2 smaller">
-<h2>3. Artefak sebagai solusi</h2>
+<section id="artefak-sebagai-solusi" class="slide level2">
+<h2>3 · Artefak sebagai solusi</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:45%;">
 <ul>
 <li>P-W01 Academic Outline Coach: membantu menyusun kerangka</li>
 <li>C-W01: mengevaluasi draf melalui sembilan temuan</li>
 <li>AI membantu, mahasiswa memutuskan, teman meninjau</li>
 </ul>
-<div class="cell" data-reveal="true" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+</div></div>
 <aside class="notes">
-<p>Tim 05 dan Tim 06 merancang tujuh artefak untuk tema ini. Pada kesempatan ini, saya fokus pada dua artefak yang sudah memiliki isi untuk dievaluasi, yaitu P-W01 dan C-W01. Pertama, P-W01 Academic Outline Coach, prompt yang membantu mahasiswa mengubah topik menjadi kerangka akademik. Prompt ini dikembangkan dalam dua versi. Versi kedua menambahkan aturan kecukupan informasi, asumsi yang dinyatakan jelas, klarifikasi yang dibatasi, serta pemeriksaan judul, penulis, jurnal, tahun, dan DOI. Prompt juga tidak boleh mengarang informasi bibliografi. Kedua, C-W01, dokumentasi evaluasi contoh draf yang menunjukkan bahwa memeriksa tulisan berarti memeriksa data, sumber, interpretasi, dan visualisasi, bukan hanya tata bahasa. Keduanya memiliki fungsi berbeda, tetapi saling melengkapi. P-W01 membantu tahap perencanaan tulisan, sedangkan C-W01 membantu mengevaluasi draf yang sudah dibuat. P-W01 juga ditinjau oleh Davindra Rasya Nugroho dari Tim 06, dan masukannya digunakan untuk menyempurnakan versi kedua.</p>
+<p>Tim 05 dan Tim 06 merancang tujuh artefak untuk tema ini. Pada kesempatan ini, saya fokus pada dua artefak yang sudah memiliki isi untuk dievaluasi, yaitu P-W01 dan C-W01. P-W01 atau Academic Outline Coach membantu mahasiswa menyusun kerangka tulisan akademik. Versi keduanya menambahkan aturan kecukupan informasi, asumsi yang dinyatakan secara eksplisit, dan pemeriksaan metadata referensi seperti judul, penulis, jurnal, tahun, serta DOI. P-W01 juga diuji melalui lima skenario dan mendapatkan masukan dari peer reviewer Tim 06, yaitu Davindra Rasya Nugroho. Sementara itu, C-W01 digunakan untuk mengevaluasi kualitas draf akademik. Evaluasinya menghasilkan sembilan temuan yang dapat digunakan sebagai dasar revisi. Kedua artefak ini menunjukkan bahwa AI dapat membantu proses penulisan dan evaluasi, tetapi mahasiswa tetap bertanggung jawab atas keputusan dan hasil akhirnya.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -428,27 +452,31 @@
           display:block!important;
       }</style></aside>
 </section>
-<section id="bukti-batasan-dan-etika" class="slide level2 smaller">
-<h2>4. Bukti, batasan, dan etika</h2>
+<section id="bukti-batasan-dan-etika" class="slide level2">
+<h2>4 · Bukti, batasan, dan etika</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:45%;">
 <ul>
 <li>5 skenario pengujian P-W01, membandingkan versi 1 dan 2</li>
 <li>9 temuan evaluasi draf melalui C-W01</li>
 <li>Survei 25 responden (23 pengguna AI): ρ = −0,78, p &lt; 0,001</li>
 <li>Bukti masih terbatas dan belum menunjukkan hubungan sebab-akibat</li>
 </ul>
-<div class="cell" data-reveal="true" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+</div></div>
 <aside class="notes">
-<p>Ini bukti yang kami miliki, sekaligus batasan yang perlu diperhatikan. P-W01 diuji dengan lima skenario untuk membandingkan versi pertama dan kedua, lalu diperbaiki berdasarkan hasil pengujian dan peninjauan Tim 06. C-W01 menghasilkan sembilan temuan konkret dari evaluasi sebuah draf akademik. Selain itu, survei terhadap 25 responden, dengan 23 pengguna AI, menunjukkan korelasi negatif antara penggunaan AI untuk menyusun draf dan kepercayaan diri menulis tanpa AI, yaitu rho minus 0,78 dengan p kurang dari 0,001. Namun, hasil ini hanya menunjukkan hubungan pada sampel tersebut, bukan sebab-akibat. Batasan lainnya adalah C-W01 baru menggunakan satu draf dari satu penulis, rubrik belum diuji antarpenilai, dan pengujian pengguna di luar tim belum dilakukan. Prinsip kami tetap sama: AI boleh membantu proses menulis, tetapi pemahaman, verifikasi, dan tanggung jawab tetap berada pada penulis.</p>
+<p>Evaluasi artefak dilakukan melalui beberapa bentuk pengujian. P-W01 diuji menggunakan lima skenario untuk membandingkan versi pertama dan kedua. C-W01 menghasilkan sembilan temuan dari evaluasi satu draf akademik. Selain itu, terdapat survei terhadap 25 responden, dengan 23 di antaranya merupakan pengguna AI. Hasilnya menunjukkan korelasi negatif sebesar minus 0,78 antara penggunaan AI untuk menyusun tulisan dan kepercayaan diri menulis tanpa AI, dengan nilai p kurang dari 0,001. Namun, korelasi ini tidak membuktikan hubungan sebab-akibat. Hasil evaluasi juga masih memiliki keterbatasan. Pengujian pengguna eksternal belum dilakukan, reliabilitas rubrik antarpenilai belum diuji, dan evaluasi C-W01 masih berfokus pada satu draf dari satu penulis. Karena itu, hasil ini belum bisa digeneralisasi. AI tetap diposisikan sebagai alat bantu, sedangkan pemeriksaan bukti, interpretasi, dan keputusan akademik berada pada manusia.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -461,14 +489,8 @@
           display:block!important;
       }</style></aside>
 </section>
-<section id="mulai-dalam-1530-menit" class="slide level2 smaller">
-<h2>5. Mulai dalam 15–30 menit</h2>
-<ul>
-<li>Pilih topik tulisan dan tentukan fokus awal</li>
-<li>Susun kerangka menggunakan P-W01</li>
-<li>Periksa sumber dan evaluasi draf dengan C-W01</li>
-<li>Beri masukan melalui Issue atau komentar PR</li>
-</ul>
+<section id="mulai-dalam-1530-menit" class="slide level2">
+<h2>5 · Mulai dalam 15–30 menit</h2>
 <div class="cell" data-reveal="true" data-layout-align="default">
 <div class="cell-output-display">
 <div>
@@ -480,8 +502,14 @@
 </div>
 </div>
 </div>
+<ul>
+<li>Pilih topik tulisan dan tentukan fokus awal</li>
+<li>Susun kerangka menggunakan P-W01</li>
+<li>Periksa sumber dan evaluasi draf dengan C-W01</li>
+<li>Beri masukan melalui Issue atau komentar PR</li>
+</ul>
 <aside class="notes">
-<p>Bagaimana mulai mencoba? Langkahnya sederhana dan bisa dilakukan sebagai percobaan awal sekitar 15 sampai 30 menit, tergantung panjang tulisan dan jumlah sumber yang diperiksa. Pertama, buka P-W01 dan pilih topik tulisan yang sedang dikerjakan, lalu tentukan fokus awalnya. Kedua, susun kerangka bersama P-W01 dan tinjau kembali pertanyaan penelitian serta susunan bagiannya. Ketiga, periksa sumber secara mandiri dengan membuka artikel asli dan mencocokkan judul, penulis, tahun, isi, serta DOI. Jangan menggunakan referensi yang keberadaannya belum pasti. Setelah itu, evaluasi draf dengan pendekatan C-W01, yaitu memeriksa konsistensi data, kesesuaian interpretasi, dan hubungan argumen dengan sumber. Terakhir, berikan umpan balik melalui Issue atau komentar Pull Request di repositori agar artefak ini terus berkembang. AI adalah alat bantu berpikir, bukan pengganti penulis. Terima kasih.</p>
+<p>Untuk mulai mencoba, teman-teman bisa memilih satu topik tulisan akademik yang sedang dikerjakan dan menentukan fokus awalnya. Setelah itu, gunakan P-W01 untuk membantu menyusun kerangka. Kerangka tersebut tetap perlu diperiksa agar alur pembahasan dan argumennya sesuai dengan tujuan tulisan. Selanjutnya, periksa sumber yang digunakan dan evaluasi draf dengan C-W01 untuk menemukan bagian yang masih perlu diperbaiki. Proses ini dapat dimulai dalam waktu sekitar 15 sampai 30 menit menggunakan topik dan draf yang sudah dimiliki. Jika menemukan bagian yang membingungkan atau memiliki saran pengembangan, teman-teman juga bisa memberikan masukan melalui Issue atau komentar Pull Request di repositori. Harapannya, artefak ini dapat terus dikembangkan bersama. Pada akhirnya, AI bukan pengganti proses berpikir, melainkan alat bantu untuk membuat proses menulis akademik menjadi lebih terarah dan kritis.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -677,9 +705,9 @@
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
