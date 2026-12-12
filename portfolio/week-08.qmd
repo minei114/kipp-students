@@ -29,6 +29,7 @@ Makalah pra-UTS dan lima laporan kasus disusun berdasarkan instruksi UTS dan pak
 | Tahap | Dokumen | Sasaran | Status |
 |---|---|---|---|
 | Pra-UTS | [paper.qmd](UTS/paper.qmd) | Empat pertanyaan kajian | Perlu diperiksa |
+| Pra-UTS | [slide.pdf](UTS/slide.pdf) | Empat pertanyaan kajian | Perlu diperiksa |
 | 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri sendiri dan pembanding sesuai paket | Perlu diperiksa |
 | 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Target sesuai ZIP 2a | Perlu diperiksa |
 | 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Target sesuai ZIP 2b | Perlu diperiksa |
